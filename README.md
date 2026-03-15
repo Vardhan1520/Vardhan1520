@@ -1,16 +1,39 @@
-## Hi there 👋
+## Hi 👋 I'm Harsh Vardhan
 
-<!--
-**Vardhan1520/Vardhan1520** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 3rd Year Engineering Student
+💻 Interested in Web Development & Machine Learning
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+
+* HTML
+* CSS
+* JavaScript
+* Python
+* Git & GitHub
+
+---
+
+## 📂 Projects
+
+* Responsive Landing Page
+* Weather App
+* Student Management System
+* Expense Tracker
+
+---
+
+## 📊 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=Vardhan1520\&show_icons=true\&theme=radical)
+
+![Streak](https://streak-stats.demolab.com/?user=Vardhan1520)
+
+---
+
+## 📫 Contact
+
+Email: vardhanharsh7062@gmail.com
+LinkedIn: www.linkedin.com/in/harsh-vardhan-8712302b1
+
